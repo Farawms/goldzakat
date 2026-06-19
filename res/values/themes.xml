@@ -1,0 +1,37 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.GoldZakatCalculator" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/gold_primary</item>
+        <item name="colorPrimaryVariant">@color/gold_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/gold_primary</item>
+        <item name="colorSecondaryVariant">@color/gold_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/gold_dark</item>
+
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/background_white</item>
+
+        <!-- Customize your theme here. -->
+        <item name="actionBarStyle">@style/Widget.GoldZakatCalculator.ActionBar</item>
+        <item name="actionBarTheme">@style/ThemeOverlay.GoldZakatCalculator.ActionBar</item>
+    </style>
+
+    <style name="Widget.GoldZakatCalculator.ActionBar" parent="Widget.AppCompat.ActionBar.Solid">
+        <item name="background">@color/gold_primary</item>
+        <item name="titleTextStyle">@style/TextAppearance.GoldZakatCalculator.ActionBar.Title</item>
+    </style>
+
+    <style name="TextAppearance.GoldZakatCalculator.ActionBar.Title" parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- Theme overlay to ensure icons (like share/back) are white on the gold background -->
+    <style name="ThemeOverlay.GoldZakatCalculator.ActionBar" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="colorControlNormal">@color/white</item>
+    </style>
+</resources>
